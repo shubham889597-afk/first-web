@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body{
+        background-color: rgb(199, 235, 247);
+        width: 100%;
+        height: 100vh;
+    }
+.navbar{
+ width: 100%;
+ height: 20px;
+ display: flex;
+ justify-content: space-between;
+ padding: 20px;
+ /*background-color: rgb(232, 213, 244);*/
+ align-items: center;
+
+} 
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+
+
+
+.navlinks a{
+   text-decoration: none;
+   color: rgb(36, 39, 46);
+   font-size: 20px;
+
+}
+
+.nav{
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+}
+.main{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.leftside{
+    display: flex;
+    text-align: center;
+    gap: 40px;
+    width: 50%;
+}
+.headingtext{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: orangered;
+}
+
+.headingpara{
+    color: rgb(49, 74, 239);
+    text-align: left;
+
+}
+
+ .about-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 80px 10%;
+      background: linear-gradient(135deg, #576a99, #ffffff);
+    }
+    .about-left{
+        flex: 1 1 45%;
+        text-align: center;
+    }
+    .about-left img {
+      width: 80%;
+      max-width: 350px;
+      border-radius: 20px;
+      transition: transform 0.4s ease, box-shadow 0.3s ease;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+    }
+
+    .about-left img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+   }
+
+    /* 👉 Right Side (Text) */
+    .about-right {
+      flex: 1 1 50%;
+      padding: 20px 40px;
+    }
+
+    .about-right h2 {
+      font-size: 2.5rem;
+      color: var(--primary-color);
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .about-right h2::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 60px;
+      height: 4px;
+      background: var(--accent-color);
+      border-radius: 4px;
+    }
+
+    .about-right p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: var(--light-text);
+      margin-bottom: 25px;
+    }
+
+    .read-more-btn {
+      display: inline-block;
+      background: var(--primary-color);
+      color: #171616;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+.read-more-btn:hover {
+      background: #4049c9;
+      transform: translateY(-3px);
+    }
+
+    /* 📱 Responsive Design */
+    @media (max-width: 900px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-left, .about-right {
+        flex: 1 1 100%;
+      }
+.about-left img {
+        max-width: 250px;
+        margin-bottom: 30px;
+      }
+
+      .about-right {
+        padding: 0 20px;
+      }
+
+      .about-right h2 {
+        font-size: 2rem;
+      }
+    }
+    body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav {
+  margin-bottom: 10px;
+}
+
+.home-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: #0056b3;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.home-link:hover {
+  background-color: #003f7f;
+}
+
+/* Services Section */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.service-card h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #222;
+  color: #ddd;
+  margin-top: 30px;
+}
+
+
+
+
+</style>
+
+
+
+
+
+
+</head>
+<body>
+    <nav class="navbar">
+<a href=""><img src="https://th.bing.com/th/id/OIP.2R3wapnSTp1vrZTadlqy4QHaHa?w=154&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="" style="height: 64px; width: 80px;"></a>
+
+<ul class="navlinks">
+<li><a href="newfie2.html">Home</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="http://">Services</a></li>
+
+
+
+</ul>
+<div class="btn">
+    <button class="nav">Login</button>
+    <button class="nav">sign up</button>
+
+    
+</div>
+
+
+
+
+    </nav>
+
+    <h1 style="font-size: large; font-family: Verdana, Geneva, Tahoma, sans-serif;">Unique</h1>
+    <img src="https://www.pngmart.com/files/8/Website-PNG-Photos.png" alt=""></a>
+
+<div class="main">
+    <div class="leftside">
+        <div class="headingtext">
+            <h1>The way of Success</h1>
+            <p style="color: rgb(24, 122, 179);">India's first free online learning Platfom. Where you can teach by india's best teachers.Just one click and join with us.click on login button.</p>
+
+        </div>
+        <div class="headingpara">
+            
+
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="rightside">
+        <h1 style="color: rgb(53, 227, 102);">Our Toppers of the year</h1>
+        <img src="https://th.bing.com/th/id/OIP.G-rJVLM7PQTYLG1pIJur6AHaEI?w=324&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+ <section class="about-section" id="about">
+    <div class="about-left">
+      <!-- 👇 Replace with your own illustrated image -->
+      <a href="#">
+        <img src="" alt="">
+      </a>
+    </div>
+
+    <div class="about-right">
+      <h2>About Me</h2>
+      <p>
+        Hi! I'm <strong>Shubham Kumar</strong> — a creative and passionate web developer who loves building
+        visually appealing, interactive, and user-friendly websites. My focus is on crafting Designs that combine functionality and aesthetics.
+      </p>
+      <p>
+        I enjoy experimenting with modern web technologies, creating responsive designs, and bringing
+        digital illustrations to life through code. Let’s create something amazing together!      </p>
+      <a href="#" class="read-more-btn">Read More</a>
+    </div>
+  </section>
+      <header>
+    <nav>
+      <a href="newfie2.html" class="home-link">🏠 Home</a>
+    </nav>
+    <h1>Our Services</h1>
+  </header>
+
+  <section class="services">
+    <div class="service-card">
+      <h2>Web Design</h2>
+      <p>Beautiful, responsive websites tailored to your business needs.</p>
+    </div>
+
+    <div class="service-card">
+      <h2>SEO Optimization</h2>
+      <p>Improve your visibility and ranking across search engines.</p>
+    </div>
+
+    <div class="service-card">
+      <h2>Content Writing</h2>
+      <p>Engaging, keyword-rich content to connect with your audience.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 The uniqe Web Universe</p>
+  </footer>
+
+
+
+
+
+
+
+
+
+</body>
+</head>
